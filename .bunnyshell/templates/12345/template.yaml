@@ -1,5 +1,6 @@
 name: "12345"
 description: "Static website template for Unblocked-Websites."
 version: "1.0.0"
+discoverable: true
 
 variables: []
