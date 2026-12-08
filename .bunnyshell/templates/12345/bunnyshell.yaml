@@ -1,0 +1,16 @@
+kind: Environment
+name: "env-12345"
+type: ephemeral
+
+components:
+  - kind: Application
+    name: "static-site"
+    gitRepo: "https://github.com/wdiojjoi67/Unblocked-Websites.git"
+    gitBranch: "main"
+    gitApplicationPath: "/"
+    dockerCompose:
+      image: nginx:latest
+      volumes:
+        - ./:/usr/share/nginx/html:ro
+      ports:
+        - "8080:80"
